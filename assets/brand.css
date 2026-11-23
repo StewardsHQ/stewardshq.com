@@ -1,0 +1,8 @@
+:root {
+  --brand-primary: #2E368E;
+  --brand-accent: #F79420;
+  --brand-bg: #FFFFFF;
+  --brand-text: #111827;
+  --font-heading: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
